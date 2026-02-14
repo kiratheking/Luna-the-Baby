@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valentine 💗</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./script.js" defer></script>
+</head>
+<body>
+
+
+
+<audio id="bgMusic" loop preload="auto">
+  <source src="img/love.mp3" type="audio/mpeg">
+</audio>
+
+
+  <!-- Floating hearts -->
+  <div id="hearts-layer" aria-hidden="true"></div>
+
+  <main class="wrap">
+
+    <!-- PAGE 1 -->
+    <section class="page active" id="page1">
+      <div class="card">
+        <h1>Will you be my Valentine? 💘</h1>
+        <p class="sub">pls say yes… i’m begging 😭</p>
+
+        <div class="btnRow">
+          <button id="yesBtn" class="btn yes">Yes 💞</button>
+          <button id="noBtn" class="btn no">No 😭</button>
+        </div>
+
+        <p id="begText" class="begText"></p>
+      </div>
+    </section>
+
+    <!-- PAGE 2 -->
+    <section class="page" id="page2">
+      <div class="card">
+        <h2>🎂 Happy Valentine’s Day</h2>
+        <p class="sub">Make a wish by blow the candle babe ✨</p>
+
+        <div class="stage">
+          <!-- Cake pic -->
+          <img src="img/pic4.jpg" id="cakeImg" class="cakeImg" alt="Cake">
+
+          <!-- Bouquet pic (hidden until blow) -->
+          <img src="img/pic5.jpg" id="bouquetImg" class="bouquetImg hidden" alt="Bouquet">
+        </div>
+
+        <button id="blowBtn" class="btn yes wide">Blow the Candle 🕯️</button>
+
+        <div id="afterGift" class="afterGift hidden">
+          <p class="sub">
+            Bby for now pls satisfied with it cuz I cannot give u a real bouquet in person 🥺💗
+          </p>
+          <button id="toLetterBtn" class="btn yes wide">Yes, I’m satisfied 💞</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 3 -->
+    <section class="page" id="page3">
+      <div class="card wideCard">
+        <h2>💌 My Love Letter</h2>
+        <p class="sub">scroll it… i wrote a lot 😚</p>
+
+        <div class="letterAndPics">
+          <!-- Letter box -->
+          <div class="letterBox">
+            <h3>To my baby 💗</h3>
+            <div class="letterScroll">
+              <p>
+                babyy df to scroll down<br><br>
+                Happy Valentine’s Day Pr 💗<br><br>
+                A khine mr sone nk a tay chr sone hr ka pl sa pyw lke pr ml mgmg ka bbyh ko a myrr gyee chit pr dl.
+                Bby mgh bawa htl win lr ka htl ka mgh bawa ka a yin nk ma tue tok pl po pee meaningful phyik lr talo po pee ll shin thn ya dr pyor foh kaung lr pr dl.
+                Mgmgh ko a myrr gyee chit pyy pee a myrr gyee a lo lke pyy loh ll kyay zuu tin pr dl mg soe dr twy akone lone ko ll thee khn pyy loh nuk mha mgmg kgkg gee ko kyay zuu sat pyy pr ohm ml xD<br><br>
+                I know I can’t give you everything in person right now, but I want you to feel my love through the little things so yeah and pee tok bbyh ko mgmg myrr gyee po chik pyy thwr pa ml gmgmh mr ka bby pl shi dr moh ah ma hoke boo mgh mr ka bby tayuk htl pl shi ag loke htr mr moh bbyh ko pl mgmg myrr gyee value htr pee chit pyy pa ml.
+                Mgmg br loke" undertsanding a myl shi pyy dr ko ll kyay zuu pr bby and I feel like damn i am finally in healthy rs so pee khn ser ya ag bby ka amyl tann loke pyy dl ll kyay zuu pr mgmg ll d rs ko amyl healthy ag htrr pa ml I lobve u with everying I have bby <br><br>
+                I choose you—today, tomorrow, and always and pls accept my mind of that I wanna give u my virginity too bby heheeheehe 💞
+                I put sabel phyu lyy nk twae tk nout case it is highkey relted to me I guess and yeah bbyh si ka a phyay ya tk day ka mg universe gyee ko pai soe thwr tk day pr and I thought I was dreaming when u said u love me. Last but not least, a myrr yee chit pyy pee a myrr gyee tan phoe htr pee bbyh nrr pl ny nai ag kyoe ser pr ml<3 love u lots mwahhhhhhhhhh
+              </p>
+            </div>
+          </div>
+
+          <!-- 3 pics layout -->
+          <div class="picsGrid">
+            <div class="pic big"><img src="img/pic1.jpg" alt="Pic 1"></div>
+            <div class="pic"><img src="img/pic2.jpg" alt="Pic 2"></div>
+            <div class="pic"><img src="img/pic3.jpg" alt="Pic 3"></div>
+          </div>
+        </div>
+
+        <div class="btnRow bottom">
+          <button id="replayBtn" class="btn no">Replay 🔁</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
